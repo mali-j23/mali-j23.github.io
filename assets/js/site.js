@@ -244,14 +244,3 @@
   } else { root.classList.add('is-in'); fill(); }
   window.addEventListener('resize', fill);
 })();
-
-/* University blog link: fade in under the certificate when it scrolls into view */
-(function () {
-  var row = document.querySelector('.blogrow.reveal');
-  if (!row || !('IntersectionObserver' in window)) return;
-  row.classList.add('is-pending');
-  var io = new IntersectionObserver(function (es) {
-    es.forEach(function (e) { if (e.isIntersecting) { row.classList.remove('is-pending'); row.classList.add('in'); io.disconnect(); } });
-  }, { threshold: 0.3 });
-  io.observe(row);
-})();
