@@ -390,11 +390,12 @@ details.poster-figs .fig-pair { margin-top: 1.5rem; }
 .edu-when { display: block; font-size: .92rem; color: var(--muted); margin-bottom: .25rem; }
 .edu-item b { display: block; font-family: var(--serif); font-weight: 500; font-size: 1.4rem; line-height: 1.25; letter-spacing: -.01em; }
 .edu-item span:last-child { display: block; margin-top: .35rem; color: var(--ink-2); max-width: 30rem; }
-.cred-cols { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 clamp(1.5rem, 4vw, 3.5rem); border-top: 1px solid var(--rule); padding-top: 1.5rem; }
+.cred-cols { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0 clamp(1.5rem, 4vw, 3.5rem); border-top: 1px solid var(--rule); padding-top: 1.5rem; }
 .cred-cols h3 { font-size: .95rem; color: var(--ink-2); margin-bottom: .6rem; }
 .cred-cols ul { list-style: none; padding: 0; margin: 0 0 1.2rem; font-size: .96rem; color: var(--ink-2); }
 .cred-cols li { margin-bottom: .5rem; line-height: 1.4; }
 .cred-cols li span { display: block; color: var(--muted); font-size: .88rem; }
+@media (max-width: 1000px) { .cred-cols { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 760px) { .edu, .cred-cols { grid-template-columns: minmax(0, 1fr); } .edu-item + .edu-item { border-top: 1px solid var(--rule); } }
 
 details.certs { border-top: 1px solid var(--rule); margin-top: .6rem; }
